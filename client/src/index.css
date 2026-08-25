@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@800&display=swap');
+@layer base {
+  body {
+    font-family: 'Nunito', sans-serif;
+    @apply min-h-screen m-0 antialiased overflow-hidden;
+    margin: 0;
+  }
+}
+
+@layer components {
+  .neon-text {
+    @apply text-white drop-shadow-[0_0_10px_rgba(255,255,255,0.5)];
+  }
+}
+
+.snowflake svg, .snow svg {
+  fill: #ffffff !important;
+}
+
+.snow-container, .snow {
+  z-index: 1 !important;
+  position: relative;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(168, 85, 247, 0.4);
+  border-radius: 10px;
+  transition: background 0.3s ease;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(168, 85, 247, 0.8);
+}
